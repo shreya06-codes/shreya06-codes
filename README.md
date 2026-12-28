@@ -61,6 +61,8 @@ testing ideas carefully, and learning from what doesn't work.
 
 ### Adaptive Remaining-Time-Aware Process Scheduling for Heterogeneous and Energy-Constrained Multi-Core Systems
 
+Check out here :https://ieeexplore.ieee.org/document/11766370
+
 My first research paper explores process scheduling in heterogeneous,
 energy-constrained multi-core environments, with a focus on remaining-time
 awareness and adaptive scheduling decisions.
@@ -81,6 +83,8 @@ awareness and adaptive scheduling decisions.
 ## 🚀 Projects
 
 ### AI-Powered CPU Scheduler Simulator
+
+Check out here: https://cpu-scheduling-simulator-green.vercel.app/
 
 An interactive project for exploring CPU scheduling algorithms and
 understanding their behavior through visualizations.
