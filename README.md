@@ -175,10 +175,6 @@ Symbiosis University of Applied Sciences, Indore
 
 ---
 
-## 📊 GitHub Activity
-
-
-<!-- ================= GITHUB ACTIVITY ================= -->
 
 ## 📊 GitHub Activity
 
