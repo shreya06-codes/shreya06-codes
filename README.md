@@ -94,16 +94,9 @@ A systematic review exploring the hardware implications and implementation consi
 
 A collaborative project focused on making communication more accessible through real-time Indian Sign Language recognition and speech generation.
 
-- Gesture recognition using MediaPipe.
-- Backend integration using FastAPI and WebSockets.
-- Recognition across 50 signs.
-- Achieved 93.50% validation accuracy.
-
-**Technologies:** Python | MediaPipe | FastAPI | WebSockets
-
 ---
 
-### 02. Logical Forge — CPU Scheduler Simulator
+### 02. CPU Scheduler Simulator
 
 An interactive simulator designed to visualise CPU scheduling algorithms and understand their behaviour through practical demonstrations.
 
@@ -152,29 +145,25 @@ Continuously exploring ideas across software development, computer systems, AI a
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scilab-CDCDCD?style=flat-square"/>
-  <img src="https://img.shields.io/badge/gem5-444444?style=flat-square"/>
 </p>
 
 ### Tools & Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black"/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white"/>
 </p>
 
 ---
 
 ## 🏆 Achievements & Leadership
 
-- 🥇 **1st Place** — Second-Year Poster Competition, IEEE WorldSUAS 2026.
-- 🏆 **Best Paper Presenter** — IEEE WorldSUAS 2026.
-- 🏆 **Best Paper Presentation Award** — ICTBIG 2026.
-- 🌐 **IEEE MP SAC Student WIE Chair** — IEEE Madhya Pradesh Section.
-- 🤝 **Student Volunteer** — ICTBIG 2026; Volunteer Recognition Certificate and Medal.
-- 🎓 **Young Genius Merit Scholarship** — Academic recognition.
+- 🥇 **1st Place** — Second-Year Poster Competition at IEEE WorldSUAS 2026 Conference
+- 🏆 **Best Paper Presentation Award** — IEEE WorldSUAS and IEEE ICTBIG 2026 Conferences
+- 🌐 **IEEE MP SAC Student WIE Chair** — IEEE Madhya Pradesh Section
+- 🤝 **Student Volunteer** —  IEEE ICTBIG 2026; Volunteer Recognition Certificate and Medal
+- 🎓 **Young Genius Merit Scholarship** — Academic recognition
 
 ---
 
