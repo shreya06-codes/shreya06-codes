@@ -73,7 +73,7 @@ My first research paper explores adaptive process scheduling in heterogeneous an
 
 ### 02. Microarchitectural Overhead and Hardware Acceleration Vectors for Finalized NIST Post-Quantum Cryptography Standards in Constrained IoT Infrastructure: A Systematic Review
 
-**ICTBIG 2026**
+**IEEE ICTBIG 2026**
 
 A systematic review exploring the hardware implications and implementation considerations of finalized NIST post-quantum cryptographic standards in resource-constrained IoT environments.
 
@@ -134,8 +134,6 @@ Continuously exploring ideas across software development, computer systems, AI a
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square"/>
 </p>
 
 ### Data Science & Computing
