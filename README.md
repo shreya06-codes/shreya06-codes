@@ -177,14 +177,19 @@ Symbiosis University of Applied Sciences, Indore
 
 ## 📊 GitHub Activity
 
+
+<!-- ================= GITHUB ACTIVITY ================= -->
+
+## 📊 GitHub Activity
+
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=shreya06-codes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=shreya06-codes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
     height="165"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreya06-codes&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=shreya06-codes&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
     height="165"
     alt="Most Used Languages"
   />
@@ -197,6 +202,7 @@ Symbiosis University of Applied Sciences, Indore
     alt="GitHub Contribution Streak"
   />
 </p>
+
 
 ---
 
